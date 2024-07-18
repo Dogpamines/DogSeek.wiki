@@ -3,9 +3,9 @@
 * [Front-End](https://github.com/Dogpamines/DogSeek-Frontend.git)
 * [App](https://github.com/Dogpamines/DogSeek-App.git)
 
-
+<br>
 🚩 프로젝트 개발기간 : 2024.06.17 ~
-
+<br>
 
 ## 멤버 구성
 <div align="center">
